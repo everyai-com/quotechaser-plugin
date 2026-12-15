@@ -1,0 +1,14 @@
+{
+  "name": "quotechaser",
+  "description": "QuoteChaser: Follow up on open quotes.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "quotechaser",
+      "source": "./",
+      "description": "Follow up on open quotes: get trade benchmarks, plan follow-up cadence, prioritize open quotes, forecast pipeline, analyze win rate, draft follow-up message."
+    }
+  ]
+}

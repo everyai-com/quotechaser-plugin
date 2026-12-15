@@ -1,0 +1,32 @@
+{
+  "name": "quotechaser",
+  "version": "1.0.0",
+  "description": "Follow up on open quotes: get trade benchmarks, plan follow-up cadence, prioritize open quotes, forecast pipeline, analyze win rate, draft follow-up message.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://quote-chaser.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/quotechaser-plugin",
+  "license": "MIT",
+  "keywords": [
+    "analyze",
+    "benchmarks",
+    "cadence",
+    "draft",
+    "follow-up",
+    "forecast",
+    "message",
+    "open",
+    "pipeline",
+    "plan",
+    "prioritize",
+    "quotes",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "QuoteChaser",
+  "documentationUrl": "https://quote-chaser.magicteams.ai/",
+  "supportUrl": "https://quote-chaser.magicteams.ai/support",
+  "privacyPolicyUrl": "https://quote-chaser.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://quote-chaser.magicteams.ai/terms"
+}
