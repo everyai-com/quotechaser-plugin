@@ -4,14 +4,8 @@ Follow up on open quotes. A Claude plugin by Magicteams AI that connects the Quo
 
 Tools: Get trade benchmarks, Plan follow-up cadence, Prioritize open quotes, Forecast pipeline, Analyze win rate, Draft follow-up message.
 
-- Website: https://quote-chaser.magicteams.ai/
-- Privacy: https://quote-chaser.magicteams.ai/privacy
-- Terms: https://quote-chaser.magicteams.ai/terms
-- Support: https://quote-chaser.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/quotechaser-plugin
-/plugin install quotechaser@quotechaser
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

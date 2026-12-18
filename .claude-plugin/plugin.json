@@ -1,6 +1,6 @@
 {
   "name": "quotechaser",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Follow up on open quotes: get trade benchmarks, plan follow-up cadence, prioritize open quotes, forecast pipeline, analyze win rate, draft follow-up message.",
   "author": {
     "name": "Magicteams AI"
